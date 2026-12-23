@@ -1,5 +1,5 @@
 # Driver name list
-DRIVER_FIRST_NAME = ["Andra", "Indra", "Felix", "Adi", "Aria", "Rizki", "Arief", "Angga", "Dimas", "Dani", "Gilang", "Agus", "Abdul", "Adit", "Agung"]
+DRIVER_FIRST_NAME = ["randspace0", "Indra", "Felix", "Adi", "Aria", "Rizki", "Arief", "Angga", "Dimas", "Dani", "Gilang", "Agus", "Abdul", "Adit", "Agung"]
 DRIVER_LAST_NAME = ["Baskoro", "Kurniawan", "Mahendra", "Nugraha", "Nugroho", "Permana", "Pradita", "Prasetyo", "Priyanto", "Purnama", "Raharjo", "Setiawan", "Saputra", "Sanjaya", "Sunarmo"]
 DRIVER_USED_NAME = []
 DRIVER_MAXIMUM_NAME_POSSIBILITY = DRIVER_FIRST_NAME.length * DRIVER_LAST_NAME.length

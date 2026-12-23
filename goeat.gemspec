@@ -5,8 +5,8 @@ require "goeat/version"
 Gem::Specification.new do |spec|
   spec.name          = "goeat"
   spec.version       = Goeat::VERSION
-  spec.authors       = ["Andra Antariksa"]
-  spec.email         = ["andra.antariksa@gmail.com"]
+  spec.authors       = ["randspace0"]
+  spec.email         = ["randspace0@proton.me"]
   spec.summary       = %q{GO-Eat is an instant food delivery service}
   spec.description   = %q{GO-Eat is an instant food delivery service}
   spec.license       = "MIT"
