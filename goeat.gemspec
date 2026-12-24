@@ -6,7 +6,7 @@ Gem::Specification.new do |spec|
   spec.name          = "goeat"
   spec.version       = Goeat::VERSION
   spec.authors       = ["randspace0"]
-  spec.email         = ["randspace0@proton.me"]
+  spec.email         = ["randspace@proton.me"]
   spec.summary       = %q{GO-Eat is an instant food delivery service}
   spec.description   = %q{GO-Eat is an instant food delivery service}
   spec.license       = "MIT"
